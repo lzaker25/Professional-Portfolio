@@ -1,4 +1,4 @@
-
+// Liam Zaker 12/3/2026
 const menuButton = document.querySelector(".menu-toggle");
 const navLinks = document.querySelector(".nav-links");
 
